@@ -1,0 +1,1 @@
+By Q4 2027 tokenized GPU-hours overtake ETH as onchain lending's largest collateral class, because agents pawn unspent compute reservations into loans that liquidate on expiry, not on price.
